@@ -54,7 +54,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-4 pt-20 md:pt-24">
+      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-4 pb-32 md:pb-40 pt-20 md:pt-24">
         {/* Logo */}
         <motion.div
           initial={{ opacity: 0, y: -20 }}
@@ -88,10 +88,10 @@ export default function Hero() {
 
         {/* CTAs */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="flex flex-col sm:flex-row items-center gap-4 w-full max-w-2xl px-4"
+          className="flex flex-col sm:flex-row items-center justify-center gap-5 w-full max-w-3xl px-4 relative z-20"
         >
           <motion.a
             href="#portfolio"
@@ -99,19 +99,27 @@ export default function Hero() {
               e.preventDefault()
               document.querySelector('#portfolio')?.scrollIntoView({ behavior: 'smooth' })
             }}
-            whileHover={{ scale: 1.05, y: -2 }}
-            whileTap={{ scale: 0.98 }}
-            className="w-full sm:w-auto px-10 py-4 bg-white text-neutral-900 font-bold text-base tracking-wide hover:bg-neutral-100 transition-all duration-300 text-center shadow-lg hover:shadow-2xl rounded-sm"
+            whileHover={{ scale: 1.08, y: -4, boxShadow: '0 20px 40px rgba(0, 0, 0, 0.3)' }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ duration: 0.3 }}
+            className="w-full sm:w-auto px-12 py-5 bg-white text-neutral-900 font-bold text-base md:text-lg tracking-wide text-center shadow-xl hover:shadow-2xl rounded-lg border-2 border-white transition-all duration-300 relative overflow-hidden group"
           >
-            View Our Work
+            <span className="relative z-10 flex items-center justify-center">
+              View Our Work
+            </span>
+            <div className="absolute inset-0 bg-neutral-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-0" />
           </motion.a>
           <motion.button
             onClick={openBooking}
-            whileHover={{ scale: 1.05, y: -2 }}
-            whileTap={{ scale: 0.98 }}
-            className="w-full sm:w-auto px-10 py-4 bg-candy-pink text-white font-bold text-base tracking-wide hover:bg-candy-pink/90 transition-all duration-300 text-center shadow-lg hover:shadow-2xl rounded-sm"
+            whileHover={{ scale: 1.08, y: -4, boxShadow: '0 20px 40px rgba(220, 38, 123, 0.4)' }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ duration: 0.3 }}
+            className="w-full sm:w-auto px-12 py-5 bg-candy-pink text-white font-bold text-base md:text-lg tracking-wide text-center shadow-xl hover:shadow-2xl rounded-lg border-2 border-candy-pink transition-all duration-300 relative overflow-hidden group"
           >
-            Book a Session
+            <span className="relative z-10 flex items-center justify-center">
+              Book a Session
+            </span>
+            <div className="absolute inset-0 bg-candy-pink/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-0" />
           </motion.button>
         </motion.div>
 
