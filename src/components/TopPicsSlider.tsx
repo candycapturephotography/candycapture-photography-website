@@ -88,8 +88,33 @@ export default function TopPicsSlider() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative max-w-5xl mx-auto"
         >
+          {/* Premium Background with Decorative Elements */}
+          <div className="absolute inset-0 -mx-4 md:-mx-8 lg:-mx-12 -my-8 pointer-events-none">
+            {/* Soft champagne beige and blush pink gradient base */}
+            <div className="absolute inset-0 bg-gradient-to-br from-amber-50/40 via-pink-50/30 to-rose-50/40" />
+            
+            {/* Warm glow behind image */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-gradient-radial from-pink-100/30 via-amber-50/20 to-transparent blur-3xl" />
+            
+            {/* Left decorative blur */}
+            <div className="absolute left-0 top-1/4 w-48 h-48 md:w-64 md:h-64 bg-gradient-to-br from-rose-100/40 to-pink-50/30 rounded-full blur-3xl" />
+            
+            {/* Right decorative blur */}
+            <div className="absolute right-0 bottom-1/4 w-48 h-48 md:w-64 md:h-64 bg-gradient-to-tl from-amber-100/40 to-pink-50/30 rounded-full blur-3xl" />
+            
+            {/* Subtle abstract shapes - top left */}
+            <div className="absolute left-8 top-8 w-24 h-24 md:w-32 md:h-32 opacity-10">
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-candy-pink to-rose-300 blur-sm" />
+            </div>
+            
+            {/* Subtle abstract shapes - bottom right */}
+            <div className="absolute right-8 bottom-8 w-20 h-20 md:w-28 md:h-28 opacity-10">
+              <div className="absolute inset-0 rounded-full bg-gradient-to-tl from-amber-300 to-pink-300 blur-sm" />
+            </div>
+          </div>
+
           {/* Main Image Container */}
-          <div className="relative aspect-[16/10] bg-gradient-to-br from-neutral-50 via-cream to-neutral-100 rounded-lg overflow-hidden shadow-xl">
+          <div className="relative aspect-[16/10] bg-gradient-to-br from-white/50 via-cream/30 to-pink-50/20 backdrop-blur-sm rounded-lg overflow-hidden shadow-2xl border border-white/50">
             <AnimatePresence initial={false} custom={direction}>
               <motion.img
                 key={current}
@@ -115,7 +140,7 @@ export default function TopPicsSlider() {
                     paginate(-1)
                   }
                 }}
-                className="absolute inset-0 w-full h-full object-contain cursor-grab active:cursor-grabbing"
+                className="absolute inset-0 w-full h-full object-contain cursor-grab active:cursor-grabbing drop-shadow-2xl"
               />
             </AnimatePresence>
 
