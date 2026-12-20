@@ -93,22 +93,26 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="flex flex-col sm:flex-row items-center gap-4 w-full max-w-2xl px-4"
         >
-          <a
+          <motion.a
             href="#portfolio"
             onClick={(e) => {
               e.preventDefault()
               document.querySelector('#portfolio')?.scrollIntoView({ behavior: 'smooth' })
             }}
-            className="w-full sm:w-auto px-10 py-4 bg-white text-neutral-900 font-bold text-base tracking-wide hover:bg-neutral-100 transition-all duration-300 text-center shadow-lg hover:shadow-xl"
+            whileHover={{ scale: 1.05, y: -2 }}
+            whileTap={{ scale: 0.98 }}
+            className="w-full sm:w-auto px-10 py-4 bg-white text-neutral-900 font-bold text-base tracking-wide hover:bg-neutral-100 transition-all duration-300 text-center shadow-lg hover:shadow-2xl rounded-sm"
           >
             View Our Work
-          </a>
-          <button
+          </motion.a>
+          <motion.button
             onClick={openBooking}
-            className="w-full sm:w-auto px-10 py-4 bg-candy-pink text-white font-bold text-base tracking-wide hover:bg-candy-pink/90 transition-all duration-300 text-center shadow-lg hover:shadow-xl"
+            whileHover={{ scale: 1.05, y: -2 }}
+            whileTap={{ scale: 0.98 }}
+            className="w-full sm:w-auto px-10 py-4 bg-candy-pink text-white font-bold text-base tracking-wide hover:bg-candy-pink/90 transition-all duration-300 text-center shadow-lg hover:shadow-2xl rounded-sm"
           >
             Book a Session
-          </button>
+          </motion.button>
         </motion.div>
 
         {/* Scroll Indicator */}
