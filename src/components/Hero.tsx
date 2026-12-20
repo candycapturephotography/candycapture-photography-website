@@ -1,7 +1,8 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useBooking } from '../context/BookingContext'
+import { useCameraButtonAnimation } from '../hooks/useCameraButtonAnimation'
 
 const heroImages = [
   '/images/wedding/Wedding-1.jpeg',
@@ -19,6 +20,9 @@ const heroImages = [
 export default function Hero() {
   const { openBooking } = useBooking()
   const [current, setCurrent] = useState(0)
+  const cameraCanvasRef = useRef<HTMLCanvasElement>(null)
+  
+  useCameraButtonAnimation(cameraCanvasRef)
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -119,7 +123,7 @@ export default function Hero() {
             </div>
           </motion.a>
 
-          {/* Book a Session Button */}
+          {/* Book a Session Button with Camera Animation */}
           <motion.button
             onClick={openBooking}
             whileHover={{ scale: 1.06, y: -3 }}
@@ -127,12 +131,19 @@ export default function Hero() {
             transition={{ duration: 0.3, ease: 'easeInOut' }}
             className="relative w-full sm:w-auto group"
           >
-            <div className="relative overflow-hidden px-10 md:px-14 py-3.5 md:py-4 bg-gradient-to-r from-candy-pink to-pink-500 text-white font-semibold text-sm md:text-base tracking-wider text-center shadow-xl hover:shadow-2xl transition-all duration-300 rounded-full border border-pink-400/30">
+            <div className="relative overflow-hidden px-10 md:px-14 py-3.5 md:py-4 bg-gradient-to-r from-candy-pink to-pink-500 text-white font-semibold text-sm md:text-base tracking-wider text-center shadow-xl hover:shadow-2xl transition-all duration-300 rounded-full border border-pink-400/30 flex items-center justify-center gap-3">
               {/* Premium overlay on hover */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               
+              {/* Mini Camera Animation Canvas */}
+              <canvas
+                ref={cameraCanvasRef}
+                className="w-6 h-6 md:w-7 md:h-7 flex-shrink-0"
+                style={{ touchAction: 'none' }}
+              />
+              
               {/* Text with premium styling */}
-              <span className="relative z-10 flex items-center justify-center gap-2">
+              <span className="relative z-10 flex items-center justify-center">
                 <span>Book a Session</span>
               </span>
               
