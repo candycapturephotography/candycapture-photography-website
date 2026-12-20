@@ -23,10 +23,10 @@ function AppContent() {
       <main>
         <Hero />
         <TopPicsSlider />
+        <Portfolio />
         <About />
         <Services />
         <OurWorkVideo />
-        <Portfolio />
         <WhyChooseUs />
         <CinematicGallery />
         <Testimonials />

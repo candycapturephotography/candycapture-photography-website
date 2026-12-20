@@ -91,7 +91,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="flex flex-col sm:flex-row items-center gap-3 w-full max-w-md px-4"
+          className="flex flex-col sm:flex-row items-center gap-4 w-full max-w-2xl px-4"
         >
           <a
             href="#portfolio"
@@ -99,13 +99,13 @@ export default function Hero() {
               e.preventDefault()
               document.querySelector('#portfolio')?.scrollIntoView({ behavior: 'smooth' })
             }}
-            className="w-full sm:w-auto px-8 py-3 bg-white text-neutral-900 font-medium text-sm tracking-wide hover:bg-neutral-100 transition-all duration-300 text-center"
+            className="w-full sm:w-auto px-10 py-4 bg-white text-neutral-900 font-bold text-base tracking-wide hover:bg-neutral-100 transition-all duration-300 text-center shadow-lg hover:shadow-xl"
           >
             View Our Work
           </a>
           <button
             onClick={openBooking}
-            className="w-full sm:w-auto px-8 py-3 border-2 border-white text-white font-medium text-sm tracking-wide hover:bg-white hover:text-neutral-900 transition-all duration-300 text-center"
+            className="w-full sm:w-auto px-10 py-4 bg-candy-pink text-white font-bold text-base tracking-wide hover:bg-candy-pink/90 transition-all duration-300 text-center shadow-lg hover:shadow-xl"
           >
             Book a Session
           </button>
