@@ -7,7 +7,7 @@ const heroImages = [
   '/images/wedding/Wedding-1.jpeg',
   '/images/wedding/wedding-05.jpg',
   '/images/prewedding/prewedding-01.jpg',
-  '/images/model/model-01.jpg',
+  '/images/model/model-09.jpg',
   '/images/wedding/wedding-12.jpg',
   '/images/maternity/maternity-01.jpg',
   '/images/prewedding/prewedding-15.jpg',

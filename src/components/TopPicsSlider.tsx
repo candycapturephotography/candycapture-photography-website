@@ -89,7 +89,7 @@ export default function TopPicsSlider() {
           className="relative max-w-5xl mx-auto"
         >
           {/* Main Image Container */}
-          <div className="relative aspect-[16/10] bg-neutral-200 rounded-lg overflow-hidden shadow-xl">
+          <div className="relative aspect-[16/10] bg-neutral-100 rounded-lg overflow-hidden shadow-xl">
             <AnimatePresence initial={false} custom={direction}>
               <motion.img
                 key={current}

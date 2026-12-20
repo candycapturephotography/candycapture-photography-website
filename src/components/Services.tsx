@@ -74,9 +74,9 @@ const services = [
     id: 5,
     title: 'Modeling',
     description: 'Cinematic fashion and portfolio photography.',
-    image: '/images/model/model-01.jpg',
+    image: '/images/model/model-09.jpg',
     folder: 'model',
-    images: Array.from({ length: 28 }, (_, i) => `/images/model/model-${(i + 1).toString().padStart(2, '0')}.jpg`),
+    images: Array.from({ length: 49 }, (_, i) => `/images/model/model-${(i + 9).toString().padStart(2, '0')}.jpg`),
   },
   {
     id: 6,

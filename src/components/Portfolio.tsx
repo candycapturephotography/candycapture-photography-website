@@ -87,11 +87,11 @@ const portfolioItems = [
     image: `/images/prewedding/prewedding-${(i + 1).toString().padStart(2, '0')}.jpg`,
     title: 'Love Story',
   })),
-  // Model - all 28
-  ...Array.from({ length: 28 }, (_, i) => ({
+  // Model - all 49
+  ...Array.from({ length: 49 }, (_, i) => ({
     id: 200 + i,
     category: 'Model',
-    image: `/images/model/model-${(i + 1).toString().padStart(2, '0')}.jpg`,
+    image: `/images/model/model-${(i + 9).toString().padStart(2, '0')}.jpg`,
     title: 'Fashion Portrait',
   })),
   // Maternity - all 27
