@@ -52,13 +52,13 @@ export default function CameraAnimation() {
       ctx.scale(scale, scale)
 
       // Draw camera body (simplified 3D effect)
-      drawCameraBody(ctx, time)
+      drawCameraBody(ctx)
 
       // Draw lens with cinematic effect
       drawLens(ctx, time)
 
       // Draw light effects
-      drawLightEffects(ctx, time, centerX, centerY)
+      drawLightEffects(ctx, time)
 
       ctx.restore()
 
@@ -66,7 +66,7 @@ export default function CameraAnimation() {
       animationId = requestAnimationFrame(drawCamera)
     }
 
-    const drawCameraBody = (ctx: CanvasRenderingContext2D, time: number) => {
+    const drawCameraBody = (ctx: CanvasRenderingContext2D) => {
       // Camera body shadow
       const shadowGradient = ctx.createRadialGradient(0, 0, 0, 0, 0, 120)
       shadowGradient.addColorStop(0, 'rgba(220, 38, 123, 0.08)')
