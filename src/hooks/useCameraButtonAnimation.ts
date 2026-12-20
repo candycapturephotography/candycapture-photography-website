@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 
-export const useCameraButtonAnimation = (canvasRef: React.RefObject<HTMLCanvasElement>) => {
+export const useCameraButtonAnimation = (canvasRef: React.RefObject<HTMLCanvasElement | null>) => {
   const animationIdRef = useRef<number | null>(null)
 
   useEffect(() => {
