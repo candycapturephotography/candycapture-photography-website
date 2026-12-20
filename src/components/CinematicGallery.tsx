@@ -68,7 +68,7 @@ export default function CinematicGallery() {
             Featured <span className="text-candy-pink">Gallery</span>
           </h2>
           <p className="text-neutral-400 text-sm md:text-base leading-relaxed px-4">
-            Scroll to explore the moments that moved us.
+            Photography is the art of frozen time, capturing moments that tell stories without words.
           </p>
         </motion.div>
       </div>

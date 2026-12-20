@@ -88,7 +88,7 @@ export default function TopPicsSlider() {
             Top <span className="text-candy-pink">Picks</span>
           </h2>
           <p className="text-neutral-600 text-sm md:text-base leading-relaxed px-4">
-            Our most stunning captures that tell unforgettable stories.
+            In every frame lies a memory, in every click lives a moment worth remembering forever.
           </p>
         </motion.div>
 
@@ -148,6 +148,17 @@ export default function TopPicsSlider() {
 
             {/* Pink accent bar */}
             <div className="absolute bottom-0 left-0 right-0 h-1 bg-candy-pink" />
+          </div>
+
+          {/* Mobile Decorative Accent Image */}
+          <div className="absolute bottom-4 right-4 z-20 md:hidden">
+            <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-white shadow-lg">
+              <img
+                src="/images/wedding/Wedding-2.jpeg"
+                alt="Decorative accent"
+                className="w-full h-full object-cover"
+              />
+            </div>
           </div>
 
           {/* Dots Indicator */}

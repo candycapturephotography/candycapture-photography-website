@@ -24,7 +24,7 @@ const services = [
     description: 'Romantic sessions that tell your love story.',
     image: '/images/prewedding/prewedding-01.jpg',
     folder: 'prewedding',
-    images: Array.from({ length: 46 }, (_, i) => `/images/prewedding/prewedding-${(i + 1).toString().padStart(2, '0')}.jpg`),
+    images: Array.from({ length: 47 }, (_, i) => `/images/prewedding/prewedding-${(i + 1).toString().padStart(2, '0')}.jpg`),
   },
   {
     id: 3,
@@ -72,6 +72,28 @@ const services = [
   },
   {
     id: 5,
+    title: 'Album Collection',
+    description: 'Curated collections that tell your complete story.',
+    image: '/images/Album/15.jpg.jpeg',
+    folder: 'album',
+    images: [
+      '/images/Album/15.jpg.jpeg',
+      '/images/Album/16.jpg.jpeg',
+      '/images/Album/17.jpg.jpeg',
+      '/images/Album/18.jpg.jpeg',
+      '/images/Album/19.jpg.jpeg',
+      '/images/Album/20.jpg.jpeg',
+      '/images/Album/24.jpg.jpeg',
+      '/images/Album/25.jpg.jpeg',
+      '/images/Album/26.jpg.jpeg',
+      '/images/Album/27.jpg.jpeg',
+      '/images/Album/28.jpg.jpeg',
+      '/images/Album/29.jpg.jpeg',
+      '/images/Album/30.jpg.jpeg',
+    ],
+  },
+  {
+    id: 6,
     title: 'Modeling',
     description: 'Cinematic fashion and portfolio photography.',
     image: '/images/model/model-09.jpg',
@@ -79,7 +101,7 @@ const services = [
     images: Array.from({ length: 49 }, (_, i) => `/images/model/model-${(i + 9).toString().padStart(2, '0')}.jpg`),
   },
   {
-    id: 6,
+    id: 7,
     title: 'Product',
     description: 'Professional imagery for your products.',
     image: '/images/product/Crackling Coco.jpg',
@@ -95,7 +117,7 @@ const services = [
     ],
   },
   {
-    id: 7,
+    id: 8,
     title: 'Birthday Events',
     description: 'Capturing celebrations and happy moments.',
     image: '/images/birthday/birthday-01.jpg',
@@ -103,7 +125,7 @@ const services = [
     images: Array.from({ length: 13 }, (_, i) => `/images/birthday/birthday-${(i + 1).toString().padStart(2, '0')}.jpg`),
   },
   {
-    id: 8,
+    id: 9,
     title: 'Corporate Events',
     description: 'Professional event coverage for businesses.',
     image: '/images/product/Neon Pink- Sree Krishna.jpg',
@@ -197,7 +219,7 @@ export default function Services() {
               Our Photography <span className="text-candy-pink">Services</span>
             </h2>
             <p className="text-neutral-600 text-sm md:text-base leading-relaxed px-4">
-              Click on any service to view our complete gallery. Whether it's an intimate celebration or a grand event, our goal is simple — to make your memories last forever.
+              Photography is a way of feeling, touching, and loving. Click any service to explore complete galleries where every photograph captures life's precious moments that deserve to be remembered forever.
             </p>
           </motion.div>
 

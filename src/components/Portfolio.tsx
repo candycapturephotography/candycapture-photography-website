@@ -2,7 +2,7 @@
 import { useInView } from 'framer-motion'
 import { useRef, useState } from 'react'
 
-const categories = ['All', 'Wedding', 'Pre-Wedding', 'Model', 'Maternity', 'Baby', 'Product', 'Birthday']
+const categories = ['All', 'Wedding', 'Pre-Wedding', 'Model', 'Maternity', 'Baby', 'Album', 'Product', 'Birthday']
 
 // ALL photos - every image in every category
 const portfolioItems = [
@@ -80,8 +80,8 @@ const portfolioItems = [
   { id: 71, category: 'Wedding', image: '/images/wedding/wedding-69.jpg', title: 'Vivid' },
   { id: 72, category: 'Wedding', image: '/images/wedding/wedding-70.jpg', title: 'Grand' },
   { id: 73, category: 'Wedding', image: '/images/wedding/wedding-71.jpg', title: 'Majestic' },
-  // Pre-Wedding - all 46
-  ...Array.from({ length: 46 }, (_, i) => ({
+  // Pre-Wedding - all 47
+  ...Array.from({ length: 47 }, (_, i) => ({
     id: 100 + i,
     category: 'Pre-Wedding',
     image: `/images/prewedding/prewedding-${(i + 1).toString().padStart(2, '0')}.jpg`,
@@ -133,6 +133,20 @@ const portfolioItems = [
     image: `/images/baby/baby-${(i + 1).toString().padStart(2, '0')}.jpg`,
     title: 'Little Wonder',
   })),
+  // Album - 13 images
+  { id: 450, category: 'Album', image: '/images/Album/15.jpg.jpeg', title: 'Cherished Memories' },
+  { id: 451, category: 'Album', image: '/images/Album/16.jpg.jpeg', title: 'Story Collection' },
+  { id: 452, category: 'Album', image: '/images/Album/17.jpg.jpeg', title: 'Timeless Album' },
+  { id: 453, category: 'Album', image: '/images/Album/18.jpg.jpeg', title: 'Beautiful Moments' },
+  { id: 454, category: 'Album', image: '/images/Album/19.jpg.jpeg', title: 'Forever Captured' },
+  { id: 455, category: 'Album', image: '/images/Album/20.jpg.jpeg', title: 'Memory Lane' },
+  { id: 456, category: 'Album', image: '/images/Album/24.jpg.jpeg', title: 'Picture Perfect' },
+  { id: 457, category: 'Album', image: '/images/Album/25.jpg.jpeg', title: 'Treasured Times' },
+  { id: 458, category: 'Album', image: '/images/Album/26.jpg.jpeg', title: 'Life Stories' },
+  { id: 459, category: 'Album', image: '/images/Album/27.jpg.jpeg', title: 'Lasting Impressions' },
+  { id: 460, category: 'Album', image: '/images/Album/28.jpg.jpeg', title: 'Golden Memories' },
+  { id: 461, category: 'Album', image: '/images/Album/29.jpg.jpeg', title: 'Special Moments' },
+  { id: 462, category: 'Album', image: '/images/Album/30.jpg.jpeg', title: 'Album Collection' },
   // Product - all 7
   { id: 500, category: 'Product', image: '/images/product/Crackling Coco.jpg', title: 'Crackling Coco' },
   { id: 501, category: 'Product', image: '/images/product/Silver Coco.jpg', title: 'Silver Coco' },

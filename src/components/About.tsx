@@ -84,7 +84,7 @@ export default function About() {
             {/* Promise */}
             <div className="mt-6 p-4 md:p-5 bg-neutral-50 border-l-4 border-candy-pink">
               <p className="text-base md:text-lg font-display font-medium text-neutral-800 italic">
-                "Your moments. Your story. Our vision."
+                "Every picture tells a story, every moment becomes a memory, every smile is a treasure forever."
               </p>
               <p className="text-xs md:text-sm text-neutral-600 mt-2">
                 📍 Proudly serving Sivakasi and surrounding areas in Tamil Nadu
