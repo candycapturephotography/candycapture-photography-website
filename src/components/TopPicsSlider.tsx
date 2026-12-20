@@ -115,7 +115,7 @@ export default function TopPicsSlider() {
                     paginate(-1)
                   }
                 }}
-                className="absolute inset-0 w-full h-full object-cover cursor-grab active:cursor-grabbing"
+                className="absolute inset-0 w-full h-full object-contain cursor-grab active:cursor-grabbing"
               />
             </AnimatePresence>
 

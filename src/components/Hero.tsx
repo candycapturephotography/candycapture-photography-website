@@ -13,9 +13,9 @@ const heroImages = [
   '/images/prewedding/prewedding-15.jpg',
   '/images/wedding/wedding-20.jpg',
   '/images/wedding/Wedding-2.jpeg',
-  '/images/model/CNY05940.jpg',
-  '/images/model/CNY05957.jpg',
-  '/images/model/CNY05968.jpg',
+  '/images/model/model-20.jpg',
+  '/images/model/model-31.jpg',
+  '/images/model/model-35.jpg',
 ]
 
 export default function Hero() {
