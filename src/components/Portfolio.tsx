@@ -118,6 +118,14 @@ const portfolioItems = [
   { id: 324, category: 'Maternity', image: '/images/maternity/Neeyum Naanum Anbe.jpg.jpeg', title: 'Neeyum Naanum' },
   { id: 325, category: 'Maternity', image: '/images/maternity/Thaimai Candy.jpg.jpeg', title: 'Thaimai' },
   { id: 326, category: 'Maternity', image: '/images/maternity/Tharame Candy.jpg.jpeg', title: 'Tharame' },
+  { id: 327, category: 'Maternity', image: '/images/maternity/model-01.jpg', title: 'Maternity Portrait' },
+  { id: 328, category: 'Maternity', image: '/images/maternity/model-02.jpg', title: 'Maternity Portrait' },
+  { id: 329, category: 'Maternity', image: '/images/maternity/model-03.jpg', title: 'Maternity Portrait' },
+  { id: 330, category: 'Maternity', image: '/images/maternity/model-04.jpg', title: 'Maternity Portrait' },
+  { id: 331, category: 'Maternity', image: '/images/maternity/model-05.jpg', title: 'Maternity Portrait' },
+  { id: 332, category: 'Maternity', image: '/images/maternity/model-06.jpg', title: 'Maternity Portrait' },
+  { id: 333, category: 'Maternity', image: '/images/maternity/model-07.jpg', title: 'Maternity Portrait' },
+  { id: 334, category: 'Maternity', image: '/images/maternity/model-08.jpg', title: 'Maternity Portrait' },
   // Baby - all 17
   ...Array.from({ length: 17 }, (_, i) => ({
     id: 400 + i,
@@ -152,7 +160,7 @@ function PortfolioItem({ item, index }: { item: (typeof portfolioItems)[0]; inde
       initial={{ opacity: 0, scale: 0.95 }}
       animate={isInView ? { opacity: 1, scale: 1 } : {}}
       transition={{ duration: 0.4, delay: (index % 12) * 0.04 }}
-      className="group relative overflow-hidden cursor-pointer aspect-square"
+      className="group relative overflow-hidden cursor-pointer aspect-square bg-gradient-to-br from-neutral-50 via-white to-cream rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-300"
     >
       <img
         src={item.image}
