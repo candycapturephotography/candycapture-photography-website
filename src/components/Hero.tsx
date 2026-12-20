@@ -91,35 +91,54 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-5 w-full max-w-3xl px-4 relative z-20"
+          className="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6 w-full max-w-3xl px-4 relative z-20"
         >
+          {/* View Our Work Button */}
           <motion.a
             href="#portfolio"
             onClick={(e) => {
               e.preventDefault()
               document.querySelector('#portfolio')?.scrollIntoView({ behavior: 'smooth' })
             }}
-            whileHover={{ scale: 1.08, y: -4, boxShadow: '0 20px 40px rgba(0, 0, 0, 0.3)' }}
-            whileTap={{ scale: 0.95 }}
-            transition={{ duration: 0.3 }}
-            className="w-full sm:w-auto px-12 py-5 bg-white text-neutral-900 font-bold text-base md:text-lg tracking-wide text-center shadow-xl hover:shadow-2xl rounded-lg border-2 border-white transition-all duration-300 relative overflow-hidden group"
+            whileHover={{ scale: 1.06, y: -3 }}
+            whileTap={{ scale: 0.96 }}
+            transition={{ duration: 0.3, ease: 'easeInOut' }}
+            className="relative w-full sm:w-auto group"
           >
-            <span className="relative z-10 flex items-center justify-center">
-              View Our Work
-            </span>
-            <div className="absolute inset-0 bg-neutral-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-0" />
+            <div className="relative overflow-hidden px-10 md:px-14 py-3.5 md:py-4 bg-white text-neutral-900 font-semibold text-sm md:text-base tracking-wider text-center shadow-lg hover:shadow-2xl transition-all duration-300 rounded-full border border-white/40">
+              {/* Premium gradient background on hover */}
+              <div className="absolute inset-0 bg-gradient-to-r from-white/10 to-white/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              
+              {/* Text with premium styling */}
+              <span className="relative z-10 flex items-center justify-center gap-2">
+                <span>View Our Work</span>
+              </span>
+              
+              {/* Animated underline effect */}
+              <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-3/4 h-0.5 bg-candy-pink transition-all duration-500 rounded-full" />
+            </div>
           </motion.a>
+
+          {/* Book a Session Button */}
           <motion.button
             onClick={openBooking}
-            whileHover={{ scale: 1.08, y: -4, boxShadow: '0 20px 40px rgba(220, 38, 123, 0.4)' }}
-            whileTap={{ scale: 0.95 }}
-            transition={{ duration: 0.3 }}
-            className="w-full sm:w-auto px-12 py-5 bg-candy-pink text-white font-bold text-base md:text-lg tracking-wide text-center shadow-xl hover:shadow-2xl rounded-lg border-2 border-candy-pink transition-all duration-300 relative overflow-hidden group"
+            whileHover={{ scale: 1.06, y: -3 }}
+            whileTap={{ scale: 0.96 }}
+            transition={{ duration: 0.3, ease: 'easeInOut' }}
+            className="relative w-full sm:w-auto group"
           >
-            <span className="relative z-10 flex items-center justify-center">
-              Book a Session
-            </span>
-            <div className="absolute inset-0 bg-candy-pink/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-0" />
+            <div className="relative overflow-hidden px-10 md:px-14 py-3.5 md:py-4 bg-gradient-to-r from-candy-pink to-pink-500 text-white font-semibold text-sm md:text-base tracking-wider text-center shadow-xl hover:shadow-2xl transition-all duration-300 rounded-full border border-pink-400/30">
+              {/* Premium overlay on hover */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              
+              {/* Text with premium styling */}
+              <span className="relative z-10 flex items-center justify-center gap-2">
+                <span>Book a Session</span>
+              </span>
+              
+              {/* Animated glow effect */}
+              <div className="absolute -inset-0.5 bg-gradient-to-r from-candy-pink to-pink-500 opacity-0 group-hover:opacity-30 blur transition-opacity duration-300 -z-10 rounded-full" />
+            </div>
           </motion.button>
         </motion.div>
 

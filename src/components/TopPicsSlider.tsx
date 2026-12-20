@@ -89,7 +89,7 @@ export default function TopPicsSlider() {
           className="relative max-w-6xl mx-auto"
         >
           {/* Main Image Container with Side Text Panels */}
-          <div className="relative flex items-center gap-0">
+          <div className="relative flex flex-col md:flex-row items-center md:items-stretch gap-0">
             {/* Left Text Panel */}
             <div className="hidden md:flex flex-col items-center justify-center w-64 lg:w-80 h-[400px] lg:h-[500px] bg-white px-6">
               <p className="text-center font-serif text-lg lg:text-xl leading-relaxed">
@@ -165,17 +165,6 @@ export default function TopPicsSlider() {
           >
             <ChevronRight className="w-5 h-5 md:w-6 md:h-6 text-neutral-900" />
           </button>
-
-          {/* Mobile Decorative Accent Image */}
-          <div className="absolute bottom-4 right-4 z-20 md:hidden">
-            <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-white shadow-lg">
-              <img
-                src="/images/wedding/Wedding-2.jpeg"
-                alt="Decorative accent"
-                className="w-full h-full object-cover"
-              />
-            </div>
-          </div>
 
           {/* Dots Indicator */}
           <div className="flex justify-center gap-2 mt-6">
