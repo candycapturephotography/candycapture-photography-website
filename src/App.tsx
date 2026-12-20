@@ -22,8 +22,8 @@ function AppContent() {
       <Navigation />
       <main>
         <Hero />
-        <About />
         <TopPicsSlider />
+        <About />
         <Services />
         <OurWorkVideo />
         <Portfolio />

@@ -61,13 +61,13 @@ export default function Navigation() {
         }`}
       >
         <div className="container-custom">
-          <nav className="flex items-center justify-between gap-4">
+          <nav className="flex items-center justify-between">
             {/* Logo */}
-            <a href="#home" onClick={(e) => { e.preventDefault(); handleNavClick('#home') }} className="relative z-10 flex-shrink-0">
+            <a href="#home" onClick={(e) => { e.preventDefault(); handleNavClick('#home') }} className="relative z-10">
               <img
                 src="/logo.png"
                 alt="Candy Capture Photography"
-                className="h-14 md:h-16 lg:h-20 w-auto max-w-[150px] md:max-w-[200px]"
+                className="h-16 md:h-20 lg:h-24 w-auto"
               />
             </a>
 
@@ -94,7 +94,7 @@ export default function Navigation() {
             {/* Book Now Button - Desktop */}
             <button
               onClick={handleBookNowClick}
-              className={`hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium tracking-wide transition-all duration-300 whitespace-nowrap flex-shrink-0 ${
+              className={`hidden md:inline-flex items-center justify-center px-5 py-2 text-sm font-medium tracking-wide transition-all duration-300 ${
                 isScrolled
                   ? 'bg-neutral-900 text-white hover:bg-neutral-800'
                   : 'bg-white text-neutral-900 hover:bg-neutral-100'
