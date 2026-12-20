@@ -42,7 +42,6 @@ export default function CameraAnimation() {
       ctx.translate(centerX, centerY)
 
       // Smooth rotation based on time
-      const rotationX = Math.sin(time * 0.0015) * 0.3
       const rotationZ = time * 0.0008
 
       // Simple 3D projection
@@ -53,7 +52,7 @@ export default function CameraAnimation() {
       ctx.scale(scale, scale)
 
       // Draw camera body (simplified 3D effect)
-      drawCameraBody(ctx, rotationX, time)
+      drawCameraBody(ctx, time)
 
       // Draw lens with cinematic effect
       drawLens(ctx, time)
@@ -67,7 +66,7 @@ export default function CameraAnimation() {
       animationId = requestAnimationFrame(drawCamera)
     }
 
-    const drawCameraBody = (ctx: CanvasRenderingContext2D, rotationX: number, time: number) => {
+    const drawCameraBody = (ctx: CanvasRenderingContext2D, time: number) => {
       // Camera body shadow
       const shadowGradient = ctx.createRadialGradient(0, 0, 0, 0, 0, 120)
       shadowGradient.addColorStop(0, 'rgba(220, 38, 123, 0.08)')
@@ -161,7 +160,7 @@ export default function CameraAnimation() {
       ctx.fill()
     }
 
-    const drawLightEffects = (ctx: CanvasRenderingContext2D, time: number, centerX: number, centerY: number) => {
+    const drawLightEffects = (ctx: CanvasRenderingContext2D, time: number) => {
       // Outer glow effect
       const glowGradient = ctx.createRadialGradient(0, 0, 0, 0, 0, 200)
       glowGradient.addColorStop(0, 'rgba(220, 38, 123, 0.08)')
