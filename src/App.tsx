@@ -6,8 +6,9 @@ import About from './components/About'
 import Services from './components/Services'
 import OurWorkVideo from './components/OurWorkVideo'
 import Portfolio from './components/Portfolio'
-import WhyChooseUs from './components/WhyChooseUs'
 import CinematicGallery from './components/CinematicGallery'
+import CameraAnimation from './components/CameraAnimation'
+import WhyChooseUs from './components/WhyChooseUs'
 import Testimonials from './components/Testimonials'
 import Instagram from './components/Instagram'
 import BookingCTA from './components/BookingCTA'
@@ -25,10 +26,11 @@ function AppContent() {
         <TopPicsSlider />
         <About />
         <Portfolio />
+        <CinematicGallery />
+        <CameraAnimation />
         <Services />
         <OurWorkVideo />
         <WhyChooseUs />
-        <CinematicGallery />
         <Testimonials />
         <Instagram />
         <BookingCTA />
